@@ -1,0 +1,82 @@
+# ===========================================================================
+# Python
+# ===========================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# ===========================================================================
+# Project-specific (contact_scraper)
+# ===========================================================================
+
+# Runtime output - never commit scraped data (contains PII in production)
+output/
+
+# Dev-only configs that should NOT ship to clients.
+# These point at test/sandbox sites or use placeholder names.
+configs/books_sandbox.json
+configs/acme_client.json
+
+# If you create any config whose name starts with `dev_` or ends with
+# `_test.json`, it will be ignored too (useful for quick experiments):
+configs/dev_*.json
+configs/*_test.json
+
+# Selenium / webdriver artifacts
+*.log
+geckodriver.log
+chromedriver.log
+.wdm/
+
+# PDF build artifacts (only the final USER_GUIDE.pdf is tracked)
+build_user_guide.py~
+*.pdf.tmp
+
+# ===========================================================================
+# Secrets & environment
+# ===========================================================================
+.env
+.env.local
+.env.*.local
+secrets.json
+credentials.json
+*.pem
+*.key
+*.crt
+
+# ===========================================================================
+# IDE / editor
+# ===========================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===========================================================================
+# OS noise
+# ===========================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+ehthumbs.db
+Desktop.ini

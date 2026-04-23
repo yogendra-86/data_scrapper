@@ -1,0 +1,19 @@
+{
+  "_comment": "Generic template for static HTML directory sites (chambers of commerce, trade association member lists, niche industry directories). Uses fast BeautifulSoup engine. Copy this and tweak selectors per client.",
+  "engine": "bs4",
+  "wait_seconds": 2,
+  "selectors": {
+    "card": ".member, .listing, .directory-item, article",
+    "name": ".name, .title, h2, h3",
+    "email": "a[href^='mailto:']",
+    "phone": "a[href^='tel:'], .phone, .telephone"
+  },
+  "extra_fields": {
+    "website": "a.website, a[href^='http']:not([href^='mailto:']):not([href^='tel:'])",
+    "address": ".address, .location"
+  },
+  "pagination": {
+    "next_selector": "a.next-page, a[rel='next'], .pagination .next a",
+    "max_pages": 10
+  }
+}

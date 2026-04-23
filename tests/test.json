@@ -1,0 +1,14 @@
+{
+  "engine": "bs4",
+  "wait_seconds": 1,
+  "selectors": {
+    "card": "article.listing",
+    "name": ".name",
+    "email": "a[href^='mailto:']",
+    "phone": "a[href^='tel:']"
+  },
+  "extra_fields": {
+    "address": ".address",
+    "category": ".category"
+  }
+}

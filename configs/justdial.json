@@ -1,0 +1,21 @@
+{
+  "_comment": "Config for JustDial-like listing pages. JustDial loads contacts via JavaScript, so Selenium is needed. Adjust selectors after inspecting the actual page - sites change these often.",
+  "engine": "selenium",
+  "wait_seconds": 4,
+  "wait_for_selector": ".resultbox",
+  "scroll_to_bottom": true,
+  "selectors": {
+    "card": ".resultbox, .cntanr",
+    "name": ".resultbox_title_anchor, .lng_cont_name",
+    "phone": ".callcontent .mobilesv, .contact-info .tel",
+    "email": "a[href^='mailto:']"
+  },
+  "extra_fields": {
+    "address": ".resultbox_address, .cont_fl_addr",
+    "rating": ".green-box, .star_m"
+  },
+  "pagination": {
+    "next_selector": "a.rsltnxtpage, a[rel='next']",
+    "max_pages": 3
+  }
+}

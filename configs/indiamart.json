@@ -1,0 +1,21 @@
+{
+  "_comment": "Config for IndiaMart-style B2B directory pages. Uses Selenium because contacts often load after interaction. Always verify selectors in the browser's DevTools before running against a new client site.",
+  "engine": "selenium",
+  "wait_seconds": 5,
+  "wait_for_selector": ".lst",
+  "scroll_to_bottom": true,
+  "selectors": {
+    "card": ".lst .card, .prd, .listingrow",
+    "name": ".companyname, .clg a, h2 a",
+    "phone": ".contactnumber, .pns_h, a[href^='tel:']",
+    "email": "a[href^='mailto:']"
+  },
+  "extra_fields": {
+    "address": ".newadd, .lctn",
+    "products": ".productDetails, .prd_title"
+  },
+  "pagination": {
+    "next_selector": "a.next, li.next a",
+    "max_pages": 5
+  }
+}
